@@ -102,7 +102,7 @@ const tl = gsap.timeline({
 });
 
 tl.to("#preloader path", {
-  duration: 2,
+  duration: 5,
   strokeDashoffset: 0,
 });
 tl.to("#preloader path", {

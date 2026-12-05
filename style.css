@@ -74,8 +74,8 @@ button {
     path{
       fill: #02122c;      
       stroke: #e2c991;
-      stroke-dasharray: 670;
-      stroke-dashoffset: 670;
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 1000;
     }
   }
 }
